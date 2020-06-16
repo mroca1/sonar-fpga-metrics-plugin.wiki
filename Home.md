@@ -37,6 +37,8 @@ Custom metrics can be of one of the following types :
 
 ## Example file
 
+format-metrics.json files should be composed as follows :
+
 ```json
 {
 	"metrics": {
@@ -86,3 +88,35 @@ Custom metrics can be of one of the following types :
 	}
 }
 ```  
+
+# Defining measures
+
+## General structure
+
+measures.json files should be composed as follows :
+
+```json
+{
+	"Metric1key": "metric1value",
+
+	"MetricNkey": "metricNvalue"
+}
+```
+Measures files which are linked to one specific source file have the same layout. Values can be numerics, strings or booleans according to the type of the corresponding metric. If you need to represent a ratio, PERCENT and FLOAT metrics can admit an array of two numerics, the first one being the current value and the second one the maximum possible value. For example, a PERCENT metric with a value of [60,200] will be displayed as a 30% value, and a FLOAT metric with a value of [400,1000] will be displayed as a 0.4 value.
+
+## Example file
+
+```json
+{
+	"Metric1": 80,
+	"Metric2": 10,
+	"Metric3": "hello",
+	"Metric4": [60, 200],
+	"Metric5": [400, 1000],
+	"Metric6": 70,
+	"Metric7": 20,
+	"Metric8": 30,
+	"Metric9": 55,
+	"Metric10": true
+}
+```
