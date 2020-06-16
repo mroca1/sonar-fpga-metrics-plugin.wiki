@@ -1,6 +1,8 @@
 # Defining metrics
 
-metrics.json files should be composed as follows :
+metrics.json files should 
+be composed as follows 
+:
 
 {
 	"metrics": {
